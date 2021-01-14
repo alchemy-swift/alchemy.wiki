@@ -9,7 +9,7 @@ public final class Request
 
 ## Inheritance
 
-[`DecodableRequest`](/DecodableRequest)
+`DecodableRequest`
 
 ## Properties
 

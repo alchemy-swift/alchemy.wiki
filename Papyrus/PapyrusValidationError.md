@@ -8,7 +8,7 @@ public struct PapyrusValidationError: Error
 
 ## Inheritance
 
-`Error`, [`ResponseConvertible`](/ResponseConvertible)
+`Error`
 
 ## Initializers
 
@@ -32,12 +32,4 @@ What went wrong.
 
 ``` swift
 let message: String
-```
-
-## Methods
-
-### `convert()`
-
-``` swift
-public func convert() throws -> EventLoopFuture<Response>
 ```

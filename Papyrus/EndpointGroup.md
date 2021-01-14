@@ -44,17 +44,6 @@ automatically inferred when they are requested.
 
 ## Initializers
 
-### `init()`
-
-Initializes an EndpointGroup with an empty `baseURL`. Should
-only be used when *providing* (i.e.
-`router.register(group.someEndpoint)`) not *consuming*
-endpoints.
-
-``` swift
-public convenience init()
-```
-
 ### `init(baseURL:)`
 
 Initialize a group with a base url.

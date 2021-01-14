@@ -12,30 +12,6 @@ public enum Weekday
 
 ## Enumeration Cases
 
-### `monday`
-
-``` swift
-case monday
-```
-
-### `wednesday`
-
-``` swift
-case wednesday
-```
-
-### `sunday`
-
-``` swift
-case sunday
-```
-
-### `tuesday`
-
-``` swift
-case tuesday
-```
-
 ### `friday`
 
 ``` swift
@@ -48,8 +24,32 @@ case friday
 case saturday
 ```
 
+### `monday`
+
+``` swift
+case monday
+```
+
+### `sunday`
+
+``` swift
+case sunday
+```
+
 ### `thursday`
 
 ``` swift
 case thursday
+```
+
+### `wednesday`
+
+``` swift
+case wednesday
+```
+
+### `tuesday`
+
+``` swift
+case tuesday
 ```
