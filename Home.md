@@ -1,4 +1,4 @@
-# API Docs
+# API Reference
 
 |Alchemy|Fusion|Papyrus|
 |-|-|-|
