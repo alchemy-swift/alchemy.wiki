@@ -8,7 +8,7 @@ can add your own services in extensions if you'd like.
 public enum Services
 ```
 
-``` 
+``` swift
 Services.db
 // equivalant to
 Container.global.resolve(Database.self)
@@ -29,7 +29,7 @@ registered, so don't forget to do so in your
 var db: Database
 ```
 
-``` 
+``` swift
 struct MyServer: Application {
     func setup() {
         Services.db = PostgresDatabase(
@@ -80,7 +80,7 @@ var client: HTTPClient
 
 Usage:
 
-``` 
+``` swift
 Services.client
     .get(url: "https://swift.org")
     .whenComplete { result in

@@ -40,7 +40,7 @@ func query() -> Query
 
 Usage:
 
-``` 
+``` swift
 database.query()
     .from(table: "users")
     .where("id" == 1)
@@ -69,7 +69,7 @@ func runRawQuery(_ sql: String, values: [DatabaseValue]) -> EventLoopFuture<[Dat
 
 Usage:
 
-``` 
+``` swift
 // No bindings
 db.runRawQuery("SELECT * FROM users where id = 1")
     .whenSuccess { rows

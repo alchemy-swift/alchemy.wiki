@@ -8,7 +8,7 @@ public protocol HTMLView: ResponseConvertible
 
 Usage:
 
-``` 
+``` swift
 struct HomeView: HTMLView {
     let title: String
     let favoriteAnimals: [String]

@@ -8,7 +8,7 @@ The core type for an Alchemy application. Implement this & it's
 public protocol Application
 ```
 
-``` 
+``` swift
 // MyApplication.swift
 struct App: Application {
     func setup() {

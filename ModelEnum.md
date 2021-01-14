@@ -9,7 +9,7 @@ public typealias ModelEnum = Codable & Parameter
 
 Usage:
 
-``` 
+``` swift
 enum TaskPriority: Int, ModelEnum {
     case low, medium, high
 }

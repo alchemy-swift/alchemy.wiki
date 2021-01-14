@@ -166,7 +166,7 @@ public func pathParameter(named key: String) -> PathParameter?
 
 Use this to fetch any parameters from the path.
 
-``` 
+``` swift
 app.post("/users/:user_id") { request in
     let theUserID = request.pathParameter(named: "user_id")?.stringValue
     ...
@@ -184,7 +184,7 @@ objects with middleware.
 
 Usage:
 
-``` 
+``` swift
 struct ExampleMiddleware: Middleware {
     func intercept(_ request: Request) -> EventLoopFuture<Request> {
         let someData: SomeData = ...

@@ -11,7 +11,7 @@ matching username & validate the password. If the row exists
 public protocol BasicAuthable: Model
 ```
 
-``` 
+``` swift
 // Start with a Rune `Model`.
 struct MyUser: BasicAuthable {
     // Note that this defaults to "username" but you can override

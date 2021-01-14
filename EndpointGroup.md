@@ -13,7 +13,7 @@ this group. An `Endpoint` must be defined as a property of an
 
 Usage:
 
-``` 
+``` swift
 final class UsersService: EndpointGroup {
     @POST("/users")
     var createUser: Endpoint<CreateUserRequest, UserDTO>

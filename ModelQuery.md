@@ -87,7 +87,7 @@ after the initial model query has completed.
 
 Usage:
 
-``` 
+``` swift
 // Consider three types, `Pet`, `Person`, and `Plant`. They
 // have the following relationships:
 struct Pet: Model {

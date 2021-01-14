@@ -34,7 +34,7 @@ be overridden for custom table names.
 var tableName: String
 ```
 
-``` 
+``` swift
 struct User: Model {
     static var tableName: String = "my_user_table"
 
@@ -69,7 +69,7 @@ var belongsToColumnSuffix: String
 
 Usage:
 
-``` 
+``` swift
 struct User: Model {
     ...
     @BelongsTo

@@ -45,7 +45,7 @@ public init(_ writer: @escaping (ResponseWriter) -> Void)
 
 Usage:
 
-``` 
+``` swift
 app.get("/stream") {
     Response { writer in
         writer.writeHead(...)
