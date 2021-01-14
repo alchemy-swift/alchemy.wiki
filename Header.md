@@ -1,5 +1,7 @@
 # Header
 
+Represents an item in a request's headers.
+
 ``` swift
 @propertyWrapper public struct Header: Codable
 ```

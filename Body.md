@@ -1,5 +1,7 @@
 # Body
 
+Represents the body of a request.
+
 ``` swift
 @propertyWrapper public struct Body<Value: Codable>: Codable, AnyBody
 ```

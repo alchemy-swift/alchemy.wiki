@@ -1,5 +1,7 @@
 # URLQuery
 
+Represents a value in the query of an endpoint's URL.
+
 ``` swift
 @propertyWrapper public struct URLQuery<Value: Codable>: Codable, AnyQuery
 ```

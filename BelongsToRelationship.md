@@ -1,7 +1,26 @@
 # BelongsToRelationship
 
+The child of a 1 - M or a 1 - 1 relationship. Backed by an
+identifier of the parent, when encoded to a database, this
+type attempt to write that identifier to a column named &#16;
+`<property-name>_id`.
+
 ``` swift
 @propertyWrapper public final class BelongsToRelationship<Child: Model, Parent: ModelMaybeOptional>: AnyBelongsTo, Codable, Relationship
+```
+
+Example:
+
+``` swift
+struct Pet: Model {
+    static let table = "pets"
+    ...
+
+    @BelongsTo
+    var owner: User // The ID value of this User will be stored
+                    // under the `owner_id` column in the
+                    // `pets` table.
+}
 ```
 
 ## Inheritance

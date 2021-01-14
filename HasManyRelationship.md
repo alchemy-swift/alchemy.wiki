@@ -1,5 +1,9 @@
 # HasManyRelationship
 
+Either side of a M - M relationship or the parent of a 1 - M
+relationship. The details of this relationship are defined
+in the initializers inherited from `HasRelationship`.
+
 ``` swift
 @propertyWrapper public final class HasManyRelationship<From: Model, To: ModelMaybeOptional>: HasRelationship<From, To>, Encodable, Relationship
 ```

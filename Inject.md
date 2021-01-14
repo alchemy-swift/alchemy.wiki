@@ -1,5 +1,11 @@
 # Inject
 
+Provides a convenient `@propertyWrapper` for injecting services to
+a type. By default, resolves services from the global container
+(`Container.global`) but if the enclosing type conforms to
+`Containerized` services are resolved from
+`EnclosingType.container`.
+
 ``` swift
 @propertyWrapper public class Inject<Service>
 ```
