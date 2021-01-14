@@ -1,19 +1,12 @@
 # Table of Contents
 
-## Alchemy
-- [Types](#types)
-- [Protocols](#protocols)
-- [Global Typealiases](#global-typealiases)
-- [Global Functions](#global-functions)
-- [Global Variables](#global-variables)
-
-## Fusion
-- [Types](#types)
-- [Protocols](#protocols)
-
-### Papyrus
-- [Types](#types)
-- [Protocols](#protocols)
+|Alchemy|Fusion|Papyrus|
+|-|-|-|
+|[Types](#types)|[Types](#types-1)|[Types](#types-2)|
+|[Protocols](#protocols)|[Protocols](#protocols-1)|[Protocols](#protocols-2)|
+|[Global Typealiases](#global-typealiases)|||
+|[Global Functions](#global-functions)|||
+|[Global Variables](#global-variables)|||
 
 # Alchemy
 
